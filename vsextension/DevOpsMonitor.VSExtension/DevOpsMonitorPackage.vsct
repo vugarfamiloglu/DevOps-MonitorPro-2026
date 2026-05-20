@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CommandTable xmlns="http://schemas.microsoft.com/VisualStudio/2005-10-18/CommandTable" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <Extern href="stdidcmd.h"/>
+  <Extern href="vsshlids.h"/>
+
+  <Commands package="guidDevOpsMonitorPackage">
+    <Groups>
+      <Group guid="guidDevOpsMonitorCmdSet" id="MainMenuGroup" priority="0x0600">
+        <Parent guid="guidSHLMainMenu" id="IDM_VS_MENU_VIEW"/>
+      </Group>
+    </Groups>
+
+    <Buttons>
+      <Button guid="guidDevOpsMonitorCmdSet" id="cmdidShowDashboard" priority="0x0100" type="Button">
+        <Parent guid="guidDevOpsMonitorCmdSet" id="MainMenuGroup" />
+        <Strings>
+          <ButtonText>DevOps Monitor</ButtonText>
+        </Strings>
+      </Button>
+    </Buttons>
+  </Commands>
+
+  <Symbols>
+    <GuidSymbol name="guidDevOpsMonitorPackage" value="{B7C3A1F2-9D8E-4F6A-A8B1-2C3D4E5F6789}" />
+    <GuidSymbol name="guidDevOpsMonitorCmdSet" value="{C8D4B2A3-AE9F-5071-B9C2-3D4E5F678901}">
+      <IDSymbol name="MainMenuGroup"    value="0x1020" />
+      <IDSymbol name="cmdidShowDashboard" value="0x0100" />
+    </GuidSymbol>
+  </Symbols>
+
+</CommandTable>

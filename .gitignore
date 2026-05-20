@@ -1,0 +1,51 @@
+# --- .NET ---
+**/bin/
+**/obj/
+**/out/
+**/.vs/
+*.user
+*.suo
+*.userprefs
+*.cache
+*.tmp
+
+# --- Database ---
+**/*.db
+**/*.db-journal
+**/*.db-shm
+**/*.db-wal
+
+# --- Frontend ---
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/dist/
+frontend/.env.local
+frontend/.env*.local
+
+# --- Backend ---
+backend/**/appsettings.Development.json
+backend/**/secrets.json
+
+# --- VS Extension ---
+vsextension/**/*.vsix
+vsextension/**/*.pdb
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Docker ---
+docker-compose.override.yml
